@@ -1,140 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mary Kumari | Cyber Security Portfolio</title>
-    <link rel="stylesheet" href="tooplate-graphite-creative.css">
-</head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mary Kumari | Cyber Security Portfolio</title>
 
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+/* NAVBAR */
+header {
+    background: #111;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+nav a:hover {
+    color: #00ffcc;
+}
+
+/* SECTIONS */
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+/* HERO */
+.hero {
+    background: #1a1a1a;
+}
+
+/* BOXES (image replacement) */
+.box {
+    height: 200px;
+    background: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+}
+</style>
+
+</head>
 <body>
 
+<!-- HEADER -->
 <header>
-    <div class="header-container">
-        <a href="#" class="logo-area">
-            <div class="logo-vector">MK</div>
-            <div class="logo-text">
-                <h1>Mary Kumari</h1>
-                <p>Cyber Security Student</p>
-            </div>
-        </a>
-
-        <nav>
-            <a href="#home" class="active">Home</a>
-            <a href="#services">Skills</a>
-            <a href="#portfolio">Projects</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </div>
+    <h2>Mary Kumari</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
-<main>
-
-<!-- HERO -->
-<section id="home" class="section-hero">
-    <div class="hero-container">
-        <div class="hero-left">
-            <h2>Cyber Security Portfolio</h2>
-            <p>I am a Cyber Security student passionate about ethical hacking, penetration testing, and network security.</p>
-            <a href="#portfolio" class="cta-button">View My Work</a>
-        </div>
-
-        <div class="slider-container">
-            <img src="images/tooplate-creative-01.jpg">
-        </div>
-    </div>
+<!-- HOME -->
+<section id="home" class="hero">
+    <h1>Cyber Security Portfolio</h1>
+    <p>I am a Cyber Security student passionate about ethical hacking, network security, and digital protection.</p>
 </section>
 
 <!-- SKILLS -->
-<section id="services" class="section-services">
-    <div class="services-container">
-        <h2 class="section-title">My Skills</h2>
-
-        <div class="services-grid">
-
-            <div class="service-card">
-                <h3>Ethical Hacking</h3>
-                <p>Knowledge of penetration testing and vulnerability assessment.</p>
-            </div>
-
-            <div class="service-card">
-                <h3>Network Security</h3>
-                <p>Understanding of firewalls, protocols, and network attacks.</p>
-            </div>
-
-            <div class="service-card">
-                <h3>Kali Linux</h3>
-                <p>Hands-on experience with tools like Nmap, Wireshark, Metasploit.</p>
-            </div>
-
-            <div class="service-card">
-                <h3>Web Security</h3>
-                <p>Knowledge of XSS, SQL Injection, and OWASP vulnerabilities.</p>
-            </div>
-
-        </div>
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+        <div class="box">Nmap</div>
+        <div class="box">Wireshark</div>
+        <div class="box">Burp Suite</div>
+        <div class="box">Kali Linux</div>
     </div>
 </section>
 
 <!-- PROJECTS -->
-<section id="portfolio" class="section-portfolio">
-    <div class="portfolio-container">
-        <h2 class="section-title">My Projects</h2>
-
-        <div class="portfolio-grid">
-
-            <div class="portfolio-item">
-                <img src="images/tooplate-creative-21.jpg">
-                <div class="portfolio-label">
-                    <h3>Password Cracking</h3>
-                    <p>John the Ripper Tool</p>
-                </div>
-            </div>
-
-            <div class="portfolio-item">
-                <img src="images/tooplate-creative-22.jpg">
-                <div class="portfolio-label">
-                    <h3>Network Scanning</h3>
-                    <p>Nmap Tool</p>
-                </div>
-            </div>
-
-        </div>
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+        <div class="box">Password Cracking (John the Ripper)</div>
+        <div class="box">Network Scanning (Nmap)</div>
+        <div class="box">Phishing Simulation</div>
     </div>
 </section>
 
 <!-- ABOUT -->
-<section id="about" class="section-about">
-    <h2 class="section-title">About Me</h2>
-
-    <div class="about-container">
-        <div class="about-content">
-            <p>I am Mary Kumari, a Cyber Security student with strong interest in ethical hacking and digital security.</p>
-            <p>I completed BSc Forensic Science and I am learning real-world cyber security tools and techniques.</p>
-        </div>
-    </div>
+<section id="about">
+    <h2>About Me</h2>
+    <p>I completed BSc Forensic Science and currently focusing on Cyber Security. I aim to build a career in ethical hacking and security analysis.</p>
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="section-contact">
-    <div class="contact-container">
-        <div class="contact-info">
-            <h3>Contact Me</h3>
-
-            <p>Email: dukkipatimary99@gmail.com</p>
-            <p>Phone: +91 9177090359</p>
-        </div>
-    </div>
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: your-email@gmail.com</p>
+    <p>Phone: +91 XXXXX XXXXX</p>
 </section>
 
-</main>
-
+<!-- FOOTER -->
 <footer>
     <p>© 2026 Mary Kumari | Cyber Security Portfolio</p>
 </footer>
-
-<script src="tooplate-graphite-script.js"></script>
 
 </body>
 </html>
